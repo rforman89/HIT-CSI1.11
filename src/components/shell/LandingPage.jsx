@@ -143,7 +143,7 @@ export default function LandingPage() {
                 marginBottom: 20,
               }}
             >
-              Camping Meijenzorgh editie
+              Château Camerlot editie
             </div>
 
             <p
