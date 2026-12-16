@@ -225,6 +225,76 @@ export default function LandingPage() {
           </section>
 
           <section
+            id="deelnemersinformatie"
+            style={{
+              background: "linear-gradient(135deg, rgba(69,10,10,0.96), rgba(24,24,27,0.98))",
+              border: "1px solid #7f1d1d",
+              borderRadius: 24,
+              padding: "30px 24px",
+              marginTop: 18,
+              boxShadow: "0 18px 55px rgba(0,0,0,0.3)",
+            }}
+          >
+            <h2
+              style={{
+                fontFamily: landingFont,
+                fontSize: "clamp(28px, 5vw, 42px)",
+                margin: "0 0 8px",
+                letterSpacing: 1,
+                color: "#fecaca",
+              }}
+            >
+              CSI: Crime Scout Investigation
+            </h2>
+            <p
+              style={{
+                fontFamily: landingFont,
+                fontSize: "clamp(24px, 4vw, 34px)",
+                lineHeight: 1.15,
+                margin: "0 0 22px",
+                color: "#ffffff",
+              }}
+            >
+              Een luxe bruiloft, een steenrijke familie en... EEN MOORD! 💀
+            </p>
+
+            <div style={{ color: "#f4f4f5", fontSize: 17, lineHeight: 1.75 }}>
+              <p style={{ margin: "0 0 16px" }}>
+                Op Château Camerlot verandert een droombruiloft in een plaats delict.
+                Eén slachtoffer, meerdere verdachten en een moordenaar die nog vrij
+                rondloopt. Wie liegt, wie spreekt de waarheid en wie heeft iets te
+                verbergen?
+              </p>
+              <p style={{ margin: "0 0 16px" }}>
+                Heb jij een goede bullshitradar? Vorm samen met andere scouts een
+                rechercheteam en duik in een spannende moordzaak. Ondervraag
+                verdachten, verzamel bewijs en ontdek de geheimen van de familie.
+              </p>
+              <p style={{ margin: "0 0 16px" }}>
+                <strong>Zet al je scoutingskills in!</strong> Ga op een uitdagende
+                hike, speel spannende spellen met en tegen andere teams en verzamel
+                waardevolle punten. Daarmee kun je extra aanwijzingen bemachtigen of
+                meer tijd krijgen om verdachten aan de tand te voelen.
+              </p>
+              <p style={{ margin: "0 0 16px" }}>
+                <strong>Nieuw dit jaar: jullie eigen CSI-app! 📱</strong> Gebruik de
+                app tijdens jullie onderzoek en ontdek wat er achter de schermen speelt.
+              </p>
+              <p style={{ margin: "0 0 16px" }}>
+                Lukt het jullie om alle puzzelstukjes op hun plek te krijgen en de
+                moordenaar te ontmaskeren?
+              </p>
+              <p style={{ margin: "0 0 16px", fontWeight: 800, color: "#fecaca" }}>
+                Verzamel je vrienden en meld je aan voor CSI HIT 2027!
+              </p>
+              <p style={{ margin: 0, color: "#d4d4d8" }}>
+                Je kunt je alleen of met een paar vrienden inschrijven. Wij delen je
+                dan in bij een rechercheteam van 5 tot 7 personen.
+              </p>
+            </div>
+          </section>
+
+          <section
             style={{
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
